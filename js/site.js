@@ -8,11 +8,15 @@
   var PHONE = "79125098113";
 
   // ===== СОЦСЕТИ: впишите ссылку в url — кнопка появится на всех страницах. Пустой url = кнопка скрыта =====
+  // Сейчас соцсети СКРЫТЫ по просьбе заказчика. Чтобы вернуть — вставьте ссылку в url:
+  //   Авито:     https://www.avito.ru/user/9acfdfa3f8b0d4e9997d3b473721d9b1/profile
+  //   ВКонтакте: https://vk.com/club235400344
+  //   Instagram: https://www.instagram.com/veronika___vershinina/
   var SOCIAL = [
-    {id:"avito",     name:"Авито",      url:"https://www.avito.ru/user/9acfdfa3f8b0d4e9997d3b473721d9b1/profile", c:"#00a4f0"},
-    {id:"vk",        name:"ВКонтакте",  url:"https://vk.com/club235400344", c:"#0077ff"},
-    {id:"instagram", name:"Instagram*", url:"https://www.instagram.com/veronika___vershinina/", c:"#d6249f"},
-    {id:"telegram",  name:"Telegram",   url:"",                             c:"#229ed9"}
+    {id:"avito",     name:"Авито",      url:"", c:"#00a4f0"},
+    {id:"vk",        name:"ВКонтакте",  url:"", c:"#0077ff"},
+    {id:"instagram", name:"Instagram*", url:"", c:"#d6249f"},
+    {id:"telegram",  name:"Telegram",   url:"", c:"#229ed9"}
   ];
 
   var CATS = window.SITE_CATS || [];
@@ -40,6 +44,9 @@
         var nm = s.name.replace("*","");
         return '<a href="'+s.url+'"'+ext+' style="--c:'+s.c+'" aria-label="'+nm+'" title="'+nm+'">'+ICONS[s.id]+(big ? '<span>'+s.name+'</span>' : '')+'</a>';
       }).join("");
+      // нет ни одной ссылки — прячем весь блок вместе с подписью «Мы в соцсетях»
+      var wrap = box.closest(".soc-row, .socbig-wrap") || box;
+      wrap.style.display = box.innerHTML ? "" : "none";
     });
     var ig = active.some(function(s){ return s.id === "instagram"; });
     document.querySelectorAll(".js-socnote").forEach(function(n){ n.hidden = !ig; });

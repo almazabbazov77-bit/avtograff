@@ -491,6 +491,38 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 .sms-desk{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.6);font-size:14px;line-height:1.45}
 .sms-desk a{text-decoration:underline;font-weight:700}
 .sms-desk pre{margin-top:8px;white-space:pre-wrap;font:inherit;font-weight:600}
+/* v10: магазин плёнок, РВД, запчасти */
+.shop{margin-top:28px;padding:28px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line)}
+.shop__head{display:flex;gap:12px 32px;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;margin-bottom:10px}
+.shop__head h3{font-family:var(--display);font-size:22px;line-height:1.2;margin-top:8px}
+.shop__head p{color:var(--muted);font-size:15px;max-width:420px}
+.shop__grp{margin-top:22px;padding-bottom:8px;font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border-bottom:1px solid var(--line-2)}
+.shop__row{display:flex;gap:16px;justify-content:space-between;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line)}
+.shop__nm{font-size:15px}
+.shop__art{display:inline-block;margin-right:10px;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.shop__pr{white-space:nowrap;font-family:var(--display);font-size:15px;color:var(--gold)}
+.shop__pr small{font-family:var(--body);font-weight:500;font-size:12px;color:var(--muted);margin-left:2px}
+.shop__foot{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.rvtypes{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.rvt{padding:22px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line)}
+.rvt small{font-family:var(--display);font-size:11px;letter-spacing:.08em;color:var(--gold)}
+.rvt h3{font-family:var(--display);font-size:18px;margin:8px 0 8px}
+.rvt p{color:var(--muted);font-size:14px}
+.rvhow{display:grid;grid-template-columns:1.5fr 1fr;gap:28px;margin-top:14px;padding:28px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line)}
+.rvhow h3{font-family:var(--display);font-size:20px;margin-bottom:12px}
+.rvhow ol{padding-left:20px;display:grid;gap:8px;color:var(--muted);font-size:15px}
+.rvhow b{color:var(--text)}
+.rvhow code{color:var(--gold);font-weight:700}
+.thr .k{font-size:13px;color:var(--muted);margin-bottom:8px}
+.thr table{width:100%;border-collapse:collapse;font-size:14px}
+.thr th,.thr td{text-align:left;padding:7px 0;border-bottom:1px solid var(--line)}
+.thr th{color:var(--dim);font-weight:600}
+.parts{display:flex;gap:24px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:34px;border-radius:var(--radius);background:linear-gradient(135deg,rgba(242,182,50,.14),rgba(242,182,50,.02));border:1px solid rgba(242,182,50,.35)}
+.parts__txt{flex:1 1 420px}
+.parts__tags{display:flex;gap:12px}
+.parts__tags span{font-family:var(--display);font-weight:800;font-size:clamp(30px,5vw,54px);color:var(--gold);line-height:1}
+@media (max-width:980px){.rvtypes{grid-template-columns:1fr 1fr}.rvhow{grid-template-columns:1fr}}
+@media (max-width:640px){.parts__tags{display:none}.rvtypes{grid-template-columns:1fr}.shop,.rvhow,.parts{padding:20px}.shop__row{flex-direction:column;gap:2px}.rvhow .btn,.parts .btn,.shop__foot .btn{white-space:normal;text-align:center;height:auto;min-height:48px;padding:10px 24px}}
 .sms-desk.ok{background:#e7f6e9;color:#14532d}
 .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
 @media (max-width:1100px){
